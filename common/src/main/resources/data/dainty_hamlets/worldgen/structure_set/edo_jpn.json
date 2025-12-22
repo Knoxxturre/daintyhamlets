@@ -1,0 +1,26 @@
+{
+    "placement": {
+        "type": "minecraft:random_spread",
+        "spacing": 16,
+        "separation": 4,
+        "salt": 14357617
+    },
+    "structures": [
+        {
+        "structure": "dainty_hamlets:edojpn_farming",
+        "weight": 5
+    },
+    {
+        "structure": "dainty_hamlets:edojpn_pastoral",
+        "weight": 5
+    },
+    {
+        "structure": "dainty_hamlets:edojpn_industry",
+        "weight": 5
+    },
+    {
+        "structure": "dainty_hamlets:edojpn_urban",
+        "weight": 5
+    }
+]
+}

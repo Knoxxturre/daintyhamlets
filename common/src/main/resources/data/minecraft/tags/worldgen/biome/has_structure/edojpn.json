@@ -1,0 +1,18 @@
+{
+    "replace": false,
+        "values": [
+            "cherry_grove",
+            {
+                "id": "c:is_mountain",
+                "required": false
+            },
+            {
+                "id": "forge:is_mountain",
+                "required": false
+            },
+            {
+                "id": "regions_unexplored:maple_forest",
+                "required": false
+            }
+    ]
+}
