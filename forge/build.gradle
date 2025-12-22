@@ -50,7 +50,7 @@ dependencies {
     annotationProcessor("org.spongepowered:mixin:0.8.5-SNAPSHOT:processor")
     modRuntimeOnly("maven.modrinth:architectury-api:1MKTLiiG")
     modRuntimeOnly("maven.modrinth:fusion-connected-textures:1.1.1-forge-mc1.20.1")
-    modRuntimeOnly("maven.modrinth:dawn-of-time:1.5.15-forge")
+    modRuntimeOnly("maven.modrinth:dawn-of-time:1.5.33-forge")
 }
 
 publishMods {

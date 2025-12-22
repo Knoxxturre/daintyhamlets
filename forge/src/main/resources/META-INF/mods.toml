@@ -29,6 +29,6 @@ side = "BOTH"
 [[dependencies.${mod_id}]]
 modId = "dawnoftimebuilder"
 mandatory = true
-versionRange = "[1.5.13,)"
+versionRange = "[1.5.33,)"
 ordering = "AFTER"
 side = "BOTH"
