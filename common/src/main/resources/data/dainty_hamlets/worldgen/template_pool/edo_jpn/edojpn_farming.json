@@ -1,0 +1,13 @@
+{
+    "name": "dainty_hamlets:edo_jpn/edojpn_farming",
+    "fallback": "minecraft:empty",
+    "elements": [{
+        "weight": 5,
+        "element": {
+            "location": "dainty_hamlets:edo_jpn/edojpn_farming",
+            "processors": "minecraft:empty",
+            "projection": "rigid",
+            "element_type": "minecraft:single_pool_element"
+        }
+    }]
+}
